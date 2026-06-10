@@ -1,44 +1,38 @@
-# vCard - Personal portfolio
+# KDM Visuals - Personal Portfolio Website
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+A premium, highly interactive, and responsive personal portfolio website built with HTML, CSS (Vanilla), and JavaScript. This portfolio showcases creative works, graphic designs, video editing projects, and community contributions.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+## ✨ Features
 
-## Demo
+- **Cinematic Preloader**: A dark-and-gold dual-ring loading animation that fades out smoothly when the page is loaded.
+- **Premium Dark Theme**: Sleek glassmorphic details and a refined dark UI matching the KDM Visuals branding.
+- **Interactive Lightbox Modal**: Click on any project card to view high-resolution previews, categories, and descriptions.
+- **AJAX Contact Form**: Fully integrated with Web3Forms to deliver user inquiries straight to your inbox without page reloads.
+- **Floating Back-to-Top Button**: Smooth scrolling navigation for easy browsing.
+- **Fully Responsive**: All sections, including the partner logos, are optimized to display side-by-side on both desktop and mobile screens.
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## 🚀 Getting Started
 
-## Prerequisites
+### Prerequisites
 
-Before you begin, ensure you have met the following requirements:
+You only need a modern web browser to open the site.
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+### Running Locally
 
-## Installing vCard
+1. Clone or download the repository:
+   ```bash
+   git clone https://github.com/DurgaManikanta/vcard-personal-portfolio.git
+   ```
+2. Open `index.html` directly in your browser, or run a local web server (e.g. VS Code Live Server).
 
-To install **vCard**, follow these steps:
+## 🛠️ Built With
 
-Linux and macOS:
+- **HTML5** (Semantic structure)
+- **CSS3** (Custom transitions, flexbox, grid, glassmorphism)
+- **JavaScript** (Page tabs, details modals, form validation, AJAX submission)
+- **Web3Forms API** (Email delivery backend)
+- **Ionicons** (Custom UI icons)
 
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
+## 📝 License
 
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+This project is open-source and available under the [MIT License](LICENSE).
