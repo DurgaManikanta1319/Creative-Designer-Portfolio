@@ -22,10 +22,27 @@
   -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
+
+  <!-- Background Glowing Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Interactive Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" data-cursor></div>
+  <div class="cursor-outline" data-cursor></div>
 
   <!--
     - #PRELOADER
@@ -606,58 +623,50 @@
 
           <h3 class="h3 skills-title">My skills</h3>
 
-          <ul class="skills-list content-card">
+          <ul class="skills-grid">
 
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Design & Editing (Photoshop, Canva, Illustrator)</h5>
-                <data value="95">95%</data>
+            <li class="skills-card" data-skill="95">
+              <div class="skills-circle-box">
+                <svg class="skills-svg" viewBox="0 0 100 100">
+                  <circle class="skills-circle-bg" cx="50" cy="50" r="40"></circle>
+                  <circle class="skills-circle-fill" cx="50" cy="50" r="40" style="stroke-dasharray: 251.2; stroke-dashoffset: 251.2;"></circle>
+                </svg>
+                <div class="skills-percentage">95%</div>
               </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-
+              <h5 class="h5 skills-name">Design & Editing (Photoshop, Canva, Illustrator)</h5>
             </li>
 
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Video Editing (Premiere Pro, CapCut, Effects)</h5>
-                <data value="90">90%</data>
+            <li class="skills-card" data-skill="90">
+              <div class="skills-circle-box">
+                <svg class="skills-svg" viewBox="0 0 100 100">
+                  <circle class="skills-circle-bg" cx="50" cy="50" r="40"></circle>
+                  <circle class="skills-circle-fill" cx="50" cy="50" r="40" style="stroke-dasharray: 251.2; stroke-dashoffset: 251.2;"></circle>
+                </svg>
+                <div class="skills-percentage">90%</div>
               </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
+              <h5 class="h5 skills-name">Video Editing (Premiere Pro, CapCut, Effects)</h5>
             </li>
 
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Media & Content Branding</h5>
-                <data value="85">85%</data>
+            <li class="skills-card" data-skill="85">
+              <div class="skills-circle-box">
+                <svg class="skills-svg" viewBox="0 0 100 100">
+                  <circle class="skills-circle-bg" cx="50" cy="50" r="40"></circle>
+                  <circle class="skills-circle-fill" cx="50" cy="50" r="40" style="stroke-dasharray: 251.2; stroke-dashoffset: 251.2;"></circle>
+                </svg>
+                <div class="skills-percentage">85%</div>
               </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
+              <h5 class="h5 skills-name">Media & Content Branding</h5>
             </li>
 
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Technical (Basic HTML, CSS, JS)</h5>
-                <data value="60">60%</data>
+            <li class="skills-card" data-skill="60">
+              <div class="skills-circle-box">
+                <svg class="skills-svg" viewBox="0 0 100 100">
+                  <circle class="skills-circle-bg" cx="50" cy="50" r="40"></circle>
+                  <circle class="skills-circle-fill" cx="50" cy="50" r="40" style="stroke-dasharray: 251.2; stroke-dashoffset: 251.2;"></circle>
+                </svg>
+                <div class="skills-percentage">60%</div>
               </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 60%;"></div>
-              </div>
-
+              <h5 class="h5 skills-name">Technical (Basic HTML, CSS, JS)</h5>
             </li>
 
           </ul>
@@ -1193,6 +1202,12 @@
   <a href="#" class="back-to-top" data-back-to-top>
     <ion-icon name="arrow-up-outline"></ion-icon>
   </a>
+
+  <!--
+    - gsap links
+  -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 
   <!--
     - custom js link
