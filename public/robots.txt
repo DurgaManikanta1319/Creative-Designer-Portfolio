@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creative-designer-portfolio-pearl.vercel.app/sitemap.xml
